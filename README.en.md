@@ -48,6 +48,12 @@ cp -r video-replication-1to1-skill/skills/video-replication-1to1 ~/workspace/cus
 
 Prerequisites: `ffmpeg` locally (for forensics), and an assistant that can generate video (e.g. Meta Muse Video) or at least write prompts.
 
+### Which AIs install directly, which need manual setup
+
+**Direct install (send the link, or run the command):** Claude Code, Codex, Cursor, Muse, Gemini CLI, Windsurf, Cline and other local agents — they have a terminal and filesystem and can pull the repo themselves.
+
+**Manual (web chat AIs):** Gemini web, ChatGPT web, Claude.ai web — no terminal, cannot install any skill. Instead: open this repo, copy the contents of `skills/video-replication-1to1/SKILL.md` to the AI, or upload the file, and it will follow the workflow.
+
 ## ⚡ 30-second quickstart
 
 1. Install the skill (either way above)
