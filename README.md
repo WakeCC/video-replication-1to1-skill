@@ -48,6 +48,12 @@ cp -r video-replication-1to1-skill/skills/video-replication-1to1 ~/workspace/cus
 
 前置条件：本机有 `ffmpeg`（取证用），助手能生成视频（如 Meta Muse Video）或至少能写提示词。
 
+### 哪些 AI 能直接装，哪些要手动
+
+**能直接装（复制链接发给它，或跑安装命令）：** Claude Code、Codex、Cursor、Muse、Gemini CLI、Windsurf、Cline 等本地 Agent —— 它们有终端和文件系统，能自己拉仓库。
+
+**要手动（网页版聊天 AI）：** Gemini 网页版、ChatGPT 网页版、Claude.ai 网页版等 —— 它们没有终端，装不了任何 skill。用法：打开本仓库，把 `skills/video-replication-1to1/SKILL.md` 的内容复制发给它，或下载后上传文件，它就能照着流程做。
+
 ## ⚡ 30 秒快速开始
 
 1. 装好技能（上面任一方式）
