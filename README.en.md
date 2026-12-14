@@ -25,6 +25,12 @@ Global install (all projects):
 npx skills add WakeCC/video-replication-1to1-skill -g
 ```
 
+Or copy this link and send it to your AI to install itself:
+
+```text
+Please install this skill: https://github.com/WakeCC/video-replication-1to1-skill
+```
+
 ### Option 2: manual copy
 
 ```bash
