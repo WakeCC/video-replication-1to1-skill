@@ -25,6 +25,12 @@ npx skills add WakeCC/video-replication-1to1-skill
 npx skills add WakeCC/video-replication-1to1-skill -g
 ```
 
+或文复制链接发给你的 AI，让它自己安装：
+
+```text
+请安装这个 skill：https://github.com/WakeCC/video-replication-1to1-skill
+```
+
 ### 方式二：手动复制
 
 ```bash
